@@ -25,4 +25,6 @@ paginate_path: "/page:num/"
 markdown: kramdown
 plugins: [jekyll-paginate, jekyll-gist]
 
+future: false
+
 theme_mode: dark
