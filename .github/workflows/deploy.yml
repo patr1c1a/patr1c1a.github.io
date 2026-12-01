@@ -4,9 +4,7 @@ on:
   push:
     branches: [master]
   schedule:
-    - cron: "*/10 * * * *"   # temporary: scheduler sanity check
-    - cron: "25 10 * 12 *"
-      timezone: "America/Argentina/Buenos_Aires"
+    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions:
