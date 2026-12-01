@@ -3,8 +3,6 @@ name: Build and deploy blog
 on:
   push:
     branches: [master]
-  schedule:
-    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions:
