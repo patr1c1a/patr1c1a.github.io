@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Cuidado con lo que guardan tus logs
-date: 2026-12-03 01:00:00
+date: 2026-12-03 01:00:00 -0300
 categories: ia
 tags: adviento2026 seguridad logs api
 published: true

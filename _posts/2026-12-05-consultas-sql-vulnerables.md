@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Una consulta SQL que puede vulnerar tu aplicación
-date: 2026-12-05 01:00:00
+date: 2026-12-05 01:00:00 -0300
 categories: ia
 tags: adviento2026 seguridad sql_injection
 published: true

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: No olvides el principio de mínimo privilegio
-date: 2026-12-06 01:00:00
+date: 2026-12-06 01:00:00 -0300
 categories: ia
 tags: adviento2026 seguridad permisos
 published: true

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: No expongas secretos en tu código
-date: 2026-12-01 01:00:00
+date: 2026-12-01 01:00:00 -0300
 categories: ia
 tags: adviento2026 seguridad secretos
 published: true

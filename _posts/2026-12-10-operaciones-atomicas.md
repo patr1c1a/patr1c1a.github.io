@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Por qué a veces tus cambios se guardan a medias
-date: 2026-12-10 01:00:00
+date: 2026-12-10 01:00:00 -0300
 categories: ia
 tags: adviento2026 transacciones atomicidad
 published: true

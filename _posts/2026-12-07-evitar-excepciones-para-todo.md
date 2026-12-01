@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Evitemos las excepciones para todo
-date: 2026-12-07 01:00:00
+date: 2026-12-07 01:00:00 -0300
 categories: ia
 tags: adviento2026 excepciones errores
 published: true

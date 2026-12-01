@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Que tu usuario no vea tus errores internos
-date: 2026-12-04 01:00:00
+date: 2026-12-04 01:00:00 -0300
 categories: ia
 tags: adviento2026 seguridad excepciones
 published: true

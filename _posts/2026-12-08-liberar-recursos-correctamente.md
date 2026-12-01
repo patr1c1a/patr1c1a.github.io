@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Liberemos los recursos
-date: 2026-12-08 01:00:00
+date: 2026-12-08 01:00:00 -0300
 categories: ia
 tags: adviento2026 recursos contexto
 published: true
