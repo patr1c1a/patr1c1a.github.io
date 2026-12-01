@@ -4,7 +4,7 @@ on:
   push:
     branches: [master]
   schedule:
-    - cron: "29 8 * 12 *"
+    - cron: "25 10 * 12 *"
       timezone: "America/Argentina/Buenos_Aires"
   workflow_dispatch:
 
