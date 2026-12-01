@@ -12,7 +12,7 @@ published: true
 
 Aunque todo se vea perfecto, no sabemos quién puede interferir. Por eso, nunca debemos confiar ciegamente en los datos del cliente.
 
-🎄 Este es el post del día 2 del calendario de adviento 2026, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
+> 🎄 **Este es el post del día 2 del calendario de adviento 2026**, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
 
 ## Qué puede pasar
 

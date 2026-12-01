@@ -11,7 +11,7 @@ published: true
 
 Cuando un pedido se reintenta, el código puede repetir lo que ya hizo. La solución: operaciones idempotentes.
 
-🎄 Este es el post del día 12 del calendario de adviento 2026, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
+> 🎄 **Este es el post del día 12 del calendario de adviento 2026**, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
 
 ## El problema
 

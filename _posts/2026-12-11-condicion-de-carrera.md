@@ -11,7 +11,7 @@ published: true
 
 Aunque tengas una validación de stock, la IA podría generar código que no sea seguro cuando hay operaciones simultáneas.
 
-🎄 Este es el post del día 11 del calendario de adviento 2026, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
+> 🎄 **Este es el post del día 11 del calendario de adviento 2026**, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
 
 ## Cuál es el problema
 

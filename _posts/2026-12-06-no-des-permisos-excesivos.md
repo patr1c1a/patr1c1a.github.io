@@ -11,7 +11,7 @@ published: true
 
 Los permisos excesivos aumentan el impacto de cualquier vulnerabilidad o error. No le des a tu aplicación más permisos de los que necesita.
 
-🎄 Este es el post del día 6 del calendario de adviento 2026, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
+> 🎄 **Este es el post del día 6 del calendario de adviento 2026**, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
 
 ## El problema
 

@@ -11,7 +11,7 @@ published: true
 
 No es solo un detalle: puede traer riesgos de seguridad.
 
-🎄 Este es el post del día 4 del calendario de adviento 2026, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
+> 🎄 **Este es el post del día 4 del calendario de adviento 2026**, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
 
 ## Cuál es el problema
 

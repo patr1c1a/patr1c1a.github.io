@@ -11,7 +11,7 @@ published: true
 
 La IA puede generar código que modifica varios datos relacionados sin garantizar que todos los cambios se completen.
 
-🎄 Este es el post del día 10 del calendario de adviento 2026, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
+> 🎄 **Este es el post del día 10 del calendario de adviento 2026**, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
 
 ## Cuándo surge el problema
 

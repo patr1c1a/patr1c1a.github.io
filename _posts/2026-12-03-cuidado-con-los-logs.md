@@ -11,7 +11,7 @@ published: true
 
 Los logs del sistema pueden capturar información sensible sin que sea obvio a simple vista.
 
-🎄 Este es el post del día 3 del calendario de adviento 2026, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
+> 🎄 **Este es el post del día 3 del calendario de adviento 2026**, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
 
 ## ¿Qué podría pasar?
 

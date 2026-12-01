@@ -11,7 +11,7 @@ published: true
 
 La IA no siempre se ocupa de liberar archivos, conexiones y otros recursos correctamente.
 
-🎄 Este es el post del día 8 del calendario de adviento 2026, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
+> 🎄 **Este es el post del día 8 del calendario de adviento 2026**, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
 
 ## El problema
 

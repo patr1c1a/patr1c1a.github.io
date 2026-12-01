@@ -11,7 +11,7 @@ published: true
 
 No todos los usuarios tienen buenas intenciones…
 
-🎄 Este es el post del día 5 del calendario de adviento 2026, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
+> 🎄 **Este es el post del día 5 del calendario de adviento 2026**, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
 
 ## El problema
 
