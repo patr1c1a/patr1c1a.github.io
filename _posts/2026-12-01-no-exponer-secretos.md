@@ -9,11 +9,9 @@ published: true
 
 [![No expongas secretos en tu código]({{ site.url }}/assets/2026-12-01-no-exponer-secretos.png){: width="40%" }]({{ site.url }}/assets/2026-12-01-no-exponer-secretos.png){: .thickbox title="" }
 
-Un error común al programar con IA es exponer secretos en el código
+Un error común al programar con IA es exponer secretos en el código. Acá te cuento cómo evitarlo y cuáles son los riesgos.
 
-Acá te cuento cómo evitarlo y cuáles son los riesgos.
-
-🎄 Este es el post del día 1 del calendario de adviento 2026, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
+🎄 **Este es el post del día 1 del calendario de adviento 2026**, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
 
 ## El problema
 
