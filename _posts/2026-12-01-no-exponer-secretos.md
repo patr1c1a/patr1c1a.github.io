@@ -11,7 +11,7 @@ published: true
 
 Un error común al programar con IA es exponer secretos en el código. Acá te cuento cómo evitarlo y cuáles son los riesgos.
 
-🎄 **Este es el post del día 1 del calendario de adviento 2026**, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.
+🎄 **Este es el post del día 1 del calendario de adviento 2026, donde cada día te doy un consejo para mejorar tu código, especialmente si te ayudas de IA para generarlo.**
 
 ## El problema
 
