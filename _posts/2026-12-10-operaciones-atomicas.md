@@ -21,8 +21,7 @@ Supongamos que desarrollamos una tienda online. Cuando se confirma una compra, n
 2. Descontar los productos del inventario.
 3. Registrar el pago.
 
-La IA genera una implementación que ejecuta estas operaciones una después de la otra.
-Pero ¿qué pasa si la segunda operación falla?
+La IA genera una implementación que ejecuta estas operaciones una después de la otra. Pero ¿qué pasa si la segunda operación falla?
 
 ## El riesgo
 

@@ -39,8 +39,8 @@ Pero, a medida que crece la cantidad de pedidos, también crece la cantidad de c
 
 No alcanza con revisar cuántos registros devuelve el endpoint: también hay que revisar cuántas consultas ejecuta.
 
-## Detectar consultas repetidas
+## Evitar consultas repetidas
 
 No toda consulta dentro de un bucle es necesariamente un problema: lo importante es detectar las repetidas, donde la cantidad crece con los resultados.
 
-Las soluciones pueden incluir carga anticipada ("eager loading"), joins o consultas agrupadas, según el caso, para traer los datos relacionados de manera eficiente, con pocas consultas.
+El problema podría solucionarse usando carga anticipada ("eager loading"), joins o consultas agrupadas, según el caso. De esa forma, traemos los datos relacionados de manera eficiente, con pocas consultas.
