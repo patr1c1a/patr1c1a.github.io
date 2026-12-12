@@ -7,7 +7,7 @@ tags: adviento2026 reglas
 published: true
 ---
 
-[![El carrito dice $900. La factura dice $1000]({{ site.url }}/assets/.2026-12-19-centralizar-reglas-de-negocio.png){: width="40%" }]({{ site.url }}/assets/2026-12-19-centralizar-reglas-de-negocio.png){: .thickbox title="" }
+[![El carrito dice $900. La factura dice $1000]({{ site.url }}/assets/2026-12-19-centralizar-reglas-de-negocio.png){: width="40%" }]({{ site.url }}/assets/2026-12-19-centralizar-reglas-de-negocio.png){: .thickbox title="" }
 
 Mismo pedido, misma app (hecha con la misma IA). Pero dos partes del código aplicaron el descuento de forma distinta.
 

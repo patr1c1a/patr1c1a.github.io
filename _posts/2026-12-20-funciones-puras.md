@@ -7,7 +7,7 @@ tags: adviento2026 funciones puras
 published: true
 ---
 
-[![Una función puede modificar algo que no esperabas]({{ site.url }}/assets/.2026-12-20-funciones-puras.png){: width="40%" }]({{ site.url }}/assets/2026-12-20-funciones-puras.png){: .thickbox title="" }
+[![Una función puede modificar algo que no esperabas]({{ site.url }}/assets/2026-12-20-funciones-puras.png){: width="40%" }]({{ site.url }}/assets/2026-12-20-funciones-puras.png){: .thickbox title="" }
 
 El código generado por IA puede modificar los argumentos y provocar cambios inesperados en otras partes de la aplicación.
 
