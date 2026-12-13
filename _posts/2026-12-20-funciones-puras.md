@@ -15,8 +15,7 @@ El código generado por IA puede modificar los argumentos y provocar cambios ine
 
 ## El problema
 
-La IA genera una función que recibe un objeto y modifica algunas de sus propiedades directamente.
-Ejemplo: buscar productos más baratos:
+La IA genera una función que recibe un objeto y modifica algunas de sus propiedades directamente. Ejemplo: buscar productos más baratos:
 
 ```python
 def tres_mas_baratos(productos):
