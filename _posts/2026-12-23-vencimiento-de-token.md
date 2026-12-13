@@ -1,7 +1,7 @@
 ---
 layout: post
 title: ¿Tu enlace para recuperar la contraseña nunca vence?
-date: 2026-12-22 01:00:00 -0300
+date: 2026-12-23 01:00:00 -0300
 categories: ia
 tags: adviento2026 token cuentas
 published: true
